@@ -1,0 +1,6 @@
+{
+  "name": "Read & Grow — 阅读成长星球",
+  "description": "A playful, parent-guided reading companion and Tamagotchi pet mini-program for young readers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

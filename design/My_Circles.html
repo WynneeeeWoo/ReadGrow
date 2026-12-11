@@ -1,0 +1,367 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Circles — Read &amp; Grow</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4ed08971059885cd===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sunny': '#F59E0B',
+        'sunny-container': '#FEF3C7',
+        'on-sunny-container': '#78350F',
+        'berry': '#FF2E93',
+        'berry-container': '#FFD9E3',
+        'on-berry-container': '#640034',
+        'mint-soft': '#D1FAE5',
+        'on-mint-soft': '#065F46',
+        'sky-soft': '#FFECF4',
+        'on-sky-soft': '#6A3457',
+        'light-primary': '#AD1C62',
+        'light-on-primary': '#FFEFF2',
+        'light-primary-container': '#FF6FA7',
+        'light-on-primary-container': '#4B0026',
+        'light-secondary': '#815100',
+        'light-on-secondary': '#FFF0E3',
+        'light-secondary-container': '#FFC885',
+        'light-on-secondary-container': '#663F00',
+        'light-tertiary': '#00675E',
+        'light-on-tertiary': '#BFFFF5',
+        'light-tertiary-container': '#91FEEF',
+        'light-on-tertiary-container': '#006259',
+        'light-error': '#B41340',
+        'light-on-error': '#FFEFEF',
+        'light-error-container': '#F74B6D',
+        'light-on-error-container': '#510017',
+        'light-background': '#FCF4F7',
+        'light-on-background': '#312E30',
+        'light-surface': '#FCF4F7',
+        'light-surface-dim': '#DBD2D6',
+        'light-surface-bright': '#FCF4F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7EFF2',
+        'light-surface-container': '#EEE6EA',
+        'light-surface-container-high': '#E9E0E4',
+        'light-surface-container-highest': '#E3DBDF',
+        'light-on-surface': '#312E30',
+        'light-surface-variant': '#E3DBDF',
+        'light-on-surface-variant': '#5F5A5D',
+        'light-outline': '#7B7578',
+        'light-outline-variant': '#B2ABAE',
+        'light-inverse-surface': '#100D10',
+        'light-inverse-on-surface': '#A19B9E',
+        'light-inverse-primary': '#FD5FA0',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FF88B3',
+        'dark-on-primary': '#610032',
+        'dark-primary-container': '#FF6FA7',
+        'dark-on-primary-container': '#4B0026',
+        'dark-secondary': '#F8A010',
+        'dark-on-secondary': '#4A2C00',
+        'dark-secondary-container': '#855300',
+        'dark-on-secondary-container': '#FFF6F0',
+        'dark-tertiary': '#E4FFF9',
+        'dark-on-tertiary': '#006B62',
+        'dark-tertiary-container': '#91FEEF',
+        'dark-on-tertiary-container': '#006259',
+        'dark-error': '#FF6E84',
+        'dark-on-error': '#490013',
+        'dark-error-container': '#A70138',
+        'dark-on-error-container': '#FFB2B9',
+        'dark-background': '#100D10',
+        'dark-on-background': '#FCF4F7',
+        'dark-surface': '#100D10',
+        'dark-surface-dim': '#100D10',
+        'dark-surface-bright': '#2F2B2E',
+        'dark-surface-container-lowest': '#000000',
+        'dark-surface-container-low': '#151215',
+        'dark-surface-container': '#1C191B',
+        'dark-surface-container-high': '#221E21',
+        'dark-surface-container-highest': '#292528',
+        'dark-on-surface': '#FCF4F7',
+        'dark-surface-variant': '#292528',
+        'dark-on-surface-variant': '#B0A9AC',
+        'dark-outline': '#797477',
+        'dark-outline-variant': '#4B4749',
+        'dark-inverse-surface': '#FFF7FA',
+        'dark-inverse-on-surface': '#585456',
+        'dark-inverse-primary': '#B12165',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Baloo 2"', 'sans-serif'],
+        'headline': ['"Baloo 2"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['11px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'button-press': '100ms',
+        'card-enter': '250ms',
+        'xp-fill': '300ms',
+      },
+      transitionDelay: {
+        'button-press': '0ms',
+        'card-enter': '0ms',
+        'xp-fill': '0ms',
+      },
+      transitionTimingFunction: {
+        'button-press': 'ease-out',
+        'card-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'xp-fill': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;family=Space+Mono:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-light-surface flex flex-col justify-between">
+    <div>
+      <!-- WeChat Mini Program Top Header (Shell Parity) -->
+      <header class="sticky top-0 z-20 bg-light-surface border-b-2 border-light-on-surface px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded-full bg-light-primary border-2 border-light-on-surface flex items-center justify-center shadow-[0_2px_0_0_#1B1C18]">
+            <span class="material-symbols-outlined text-light-on-primary text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">rocket_launch</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-md text-light-on-surface leading-none" data-design-text-token="headline-md">Read &amp; Grow</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">阅读成长星球</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button id="parent-mode-btn" type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-sunny-container text-on-sunny-container border-2 border-light-on-surface shadow-[0_2px_0_0_#1B1C18] active:translate-y-0.5 active:shadow-none transition-transform duration-button-press ease-button-press" aria-label="Toggle Parent Mode">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">shield_person</span>
+            <span class="font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">Parent 家长</span>
+          </button>
+
+          <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container-lowest border-2 border-light-on-surface" aria-hidden="true">
+            <span class="material-symbols-outlined text-body-md text-light-on-surface">more_horiz</span>
+            <span class="w-px h-3.5 bg-light-outline-variant"></span>
+            <span class="material-symbols-outlined text-body-md text-light-on-surface">radio_button_checked</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="px-page-margin pt-gutter-lg pb-gutter-xl flex flex-col gap-gutter-xl">
+        <!-- Title + School Safety Pill -->
+        <section aria-label="Circles header" class="flex flex-col gap-gutter-sm">
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <h1 class="font-display text-display-lg-mobile text-light-on-surface" data-design-text-token="display-lg-mobile">My Circles</h1>
+            <span class="font-body text-body-sm text-light-on-surface-variant shrink-0" data-design-text-token="body-sm">我的阅读圈子</span>
+          </div>
+
+          <div class="inline-flex self-start items-center gap-1.5 px-3 py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container border-2 border-light-on-surface">
+            <span class="material-symbols-outlined text-body-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified_user</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">School Moderated · 学校审核保护</span>
+          </div>
+        </section>
+
+        <!-- Circle Switcher Tabs -->
+        <section aria-label="Circle switcher" class="flex flex-col gap-gutter-md">
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+            <div role="tablist" aria-label="Reading circles" class="grid grid-cols-3 p-1 rounded-full bg-light-surface-container-high border-2 border-light-on-surface gap-1">
+              <button role="tab" id="circle-class" aria-selected="true" tabindex="0" onclick="switchCircle(&#39;class&#39;)" class="py-1.5 px-2 rounded-full bg-light-primary-container text-light-on-primary-container transition-colors duration-button-press">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Class 3B 班</span>
+              </button>
+              <button role="tab" id="circle-grade" aria-selected="false" tabindex="-1" onclick="switchCircle(&#39;grade&#39;)" class="py-1.5 px-2 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-button-press">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Grade 3 年级</span>
+              </button>
+              <button role="tab" id="circle-interest" aria-selected="false" tabindex="-1" onclick="switchCircle(&#39;interest&#39;)" class="py-1.5 px-2 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-button-press">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Sci-Fi 兴趣</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Share Pet Snap Card CTA -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-light-primary-container text-light-on-primary-container border-2 border-light-on-surface shadow-[0_4px_0_0_#1B1C18] active:translate-y-0.5 active:shadow-none transition-transform duration-button-press ease-button-press">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Share Reading Card 分享阅读卡</span>
+          </button>
+        </section>
+
+        <!-- Classmates Reading Wall -->
+        <section aria-label="Classmates reading wall" id="circle-feed" class="flex flex-col gap-gutter-lg">
+          <!-- Post 1: Momo & Palette-Puff -->
+          <article data-circle="class" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-light-surface-container-lowest border-2 border-light-on-surface shadow-[0_4px_0_0_#1B1C18] p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCX3JVusofv6yxSxEf0uIuzuB1ZdLf1E8tN2A5bLlobz2FBT1UI65JiT1chwZHZcLAPkOS6YvpzgRns6YqU2Jy4aTAls_YdKPY3uPHW7GdABl4CYG6ui3OabErFLIXzQo3dAZAhMGbPtOwm9oeZH2C6nbc3CY8Uvi_lLqeGcVT-hL1S4imFa9KxvTwDDj7ep7SVYkEkGmLOP2t2cN6I4hjoGJJzKVQT8U3cbKwEI09p3SqWypXD30SlJW_r" alt="Momo&#39;s Palette-Puff Art Pet" class="w-11 h-11 rounded-full object-cover border-2 border-light-on-surface shrink-0" data-stitch-original-src="ea8990e732b4dbdd===../../images/pet_palette_puff.jpg">
+                <div class="min-w-0 flex flex-col">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Momo · 小彩团</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Class 3B · 12m ago</span>
+                </div>
+              </div>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-berry-container text-on-berry-container border-2 border-light-on-surface shrink-0">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Pet Snap</span>
+              </span>
+            </header>
+
+            <!-- Shared Book Recommendation Card -->
+            <div class="rounded-lg bg-sky-soft border-2 border-light-on-surface p-gutter-md flex items-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOdsxEM2nTjmdcGTI6-AZCewGXKuHC2iA-RR3ao7Yyh_BpDLRTq34gBPodsIbwNkRknddt96REnTlTpwyU-yI86vWzLEUDatbwlYlpgLz244hDitYDzVJjZyKhdCBo82Mh70mc-6rifDb21Bu-5tZmVHWJ77B66Cz4gKSQ_8y_tV75rOQg4COi3Mg6jraG1NfpFYFJlA6Us8QVf4EEl2I90_npqkNUMZTDlEJqPJpAgOedQZ4lLHfPnEBYIf1W" alt="Charlotte&#39;s Web cover" class="w-14 h-20 object-cover rounded-sm border-2 border-light-on-surface shrink-0" data-stitch-original-src="d549bb53f1166abd===../../images/book_charlottes_web.jpg">
+              <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Charlotte&#39;s Web 夏洛的网</span>
+                <p class="font-body text-body-sm text-light-on-surface text-pretty" data-design-text-token="body-sm">
+                  &#34;Wilbur and Charlotte&#39;s friendship made me smile! 小猪和夏洛的友谊太温暖了！&#34;
+                </p>
+              </div>
+            </div>
+
+            <footer class="flex items-center justify-between gap-gutter-sm">
+              <button type="button" onclick="toggleCheer(this)" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-sunny-container text-on-sunny-container border-2 border-light-on-surface shadow-[0_2px_0_0_#1B1C18] active:translate-y-0.5 active:shadow-none transition-transform duration-button-press">
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Cheer 加油</span>
+              </button>
+
+              <button type="button" onclick="toggleWant(this)" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container border-2 border-light-on-surface shadow-[0_2px_0_0_#1B1C18] active:translate-y-0.5 active:shadow-none transition-transform duration-button-press">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">bookmark_add</span>
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">+ Want 想读</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Post 2: Leo & Pixel-Fox -->
+          <article data-circle="grade" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-light-surface-container-lowest border-2 border-light-on-surface shadow-[0_4px_0_0_#1B1C18] p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMgudcutKpcC68bMFzKwrwZRM18aKfNKM821a4oDife2ok7aMoqC27HkH0tTcthCv_AIoZwrET_BGaqNTMA1gq1uN90xNqZ5H6gm9YLtf4JR0yZHEutHhNDKKt3bgY0cdrKVW-l8n2rDFhJ8D-Yg03yB1h8NayLqyt7PiGfKlplobj_t2IMB3vovT2-fO7tuZvehATdQaQcGUc-Tc9hSL9cN3uEUhNQXZTxq15SsEAHLoTpi31zk-k" alt="Leo&#39;s Pixel-Fox Adventure Pet" class="w-11 h-11 rounded-full object-cover border-2 border-light-on-surface shrink-0" data-stitch-original-src="c9eff7e91ee74e2f===../../images/pet_pixel_fox.jpg">
+                <div class="min-w-0 flex flex-col">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Leo · 小灵狐</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Class 3B · 1h ago</span>
+                </div>
+              </div>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container border-2 border-light-on-surface shrink-0">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Finished</span>
+              </span>
+            </header>
+
+            <div class="rounded-lg bg-light-surface-container-low border-2 border-light-on-surface p-gutter-md flex items-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUix8H0PVRUY1DjO0TWdPTzVNqF13YABty33PS5Ip8bJXKDHe_eRW_ZP_po4P48tTTYCZ-jeHMMAuqVFEsLx3mw6wTgIr431Zy5F7uUkSr2GA8m3igGuJBFOIP-pFcvoGXs2SIllAsk-EUGLpRncH_g1xdeqFtJ_O4MsZuoUOy5ApROC1D_LflQKt97oMhAY1spoz1M4Tc3hfhr0udbVT4k288XV2O5orQbm3yyVr6ViZ6Tmqr0j4htq8" alt="The Wild Robot cover" class="w-14 h-20 object-cover rounded-sm border-2 border-light-on-surface shrink-0" data-stitch-original-src="5a0e6f6e3e9bad23===../../images/book_wild_robot.jpg">
+              <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">The Wild Robot 荒野机器人</span>
+                <p class="font-body text-body-sm text-light-on-surface text-pretty" data-design-text-token="body-sm">
+                  &#34;Best nature adventure! Unlocked a compass for Pixel-Fox. 帮小灵狐解锁了指南针！&#34;
+                </p>
+              </div>
+            </div>
+
+            <footer class="flex items-center justify-between gap-gutter-sm">
+              <button type="button" onclick="toggleCheer(this)" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-sunny-container text-on-sunny-container border-2 border-light-on-surface shadow-[0_2px_0_0_#1B1C18] active:translate-y-0.5 active:shadow-none transition-transform duration-button-press">
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Cheer 加油</span>
+              </button>
+
+              <button type="button" onclick="toggleWant(this)" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container border-2 border-light-on-surface shadow-[0_2px_0_0_#1B1C18] active:translate-y-0.5 active:shadow-none transition-transform duration-button-press">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">bookmark_add</span>
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">+ Want 想读</span>
+              </button>
+            </footer>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <!-- Bottom Tab Bar (Shell Parity, Circles Tab Active) -->
+    <nav aria-label="Primary navigation" class="z-30 w-full px-page-margin pb-gutter-md pt-gutter-sm bg-light-surface">
+      <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon">
+        <div role="tablist" aria-label="Mini Program tabs" class="grid grid-cols-4 gap-1 p-1.5 rounded-xl bg-light-surface-container-lowest border-2 border-light-on-surface shadow-[0_4px_0_0_#1B1C18]">
+          <button role="tab" id="tab-pet" aria-selected="false" tabindex="-1" class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-lg text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">pets</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Pet 宠物</span>
+          </button>
+
+          <button role="tab" id="tab-books" aria-selected="false" tabindex="-1" class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-lg text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu_book</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Read 书架</span>
+          </button>
+
+          <button role="tab" id="tab-circles" aria-selected="true" tabindex="0" class="relative flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-lg bg-light-primary-container text-light-on-primary-container border-2 border-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">groups</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Circles 圈子</span>
+          </button>
+
+          <button role="tab" id="tab-settings" aria-selected="false" tabindex="-1" class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-lg text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Settings 设置</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    function switchCircle(tab) {
+      var tabs = ['class', 'grade', 'interest'];
+      tabs.forEach(function (t) {
+        var btn = document.getElementById('circle-' + t);
+        if (!btn) return;
+        if (t === tab) {
+          btn.setAttribute('aria-selected', 'true');
+          btn.className = 'py-1.5 px-2 rounded-full bg-light-primary-container text-light-on-primary-container transition-colors duration-button-press';
+        } else {
+          btn.setAttribute('aria-selected', 'false');
+          btn.className = 'py-1.5 px-2 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-button-press';
+        }
+      });
+    }
+
+    function toggleCheer(btn) {
+      var span = btn.querySelector('span[data-design-text-token]');
+      if (span) {
+        span.textContent = span.textContent.indexOf('Cheered') === -1 ? 'Cheered 已加油' : 'Cheer 加油';
+      }
+    }
+
+    function toggleWant(btn) {
+      var span = btn.querySelector('span[data-design-text-token]');
+      if (span) {
+        span.textContent = span.textContent.indexOf('Saved') === -1 ? 'Saved 已想读' : '+ Want 想读';
+      }
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sunny: #F59E0B;
+  --color-sunny-container: #FEF3C7;
+  --color-on-sunny-container: #78350F;
+  --color-berry: #FF2E93;
+  --color-berry-container: #FFD9E3;
+  --color-on-berry-container: #640034;
+  --color-mint-soft: #D1FAE5;
+  --color-on-mint-soft: #065F46;
+  --color-sky-soft: #FFECF4;
+  --color-on-sky-soft: #6A3457;
+
+  --color-light-primary: #AD1C62;
+  --color-light-on-primary: #FFEFF2;
+  --color-light-primary-container: #FF6FA7;
+  --color-light-on-primary-container: #4B0026;
+  --color-light-secondary: #815100;
+  --color-light-on-secondary: #FFF0E3;
+  --color-light-secondary-container: #FFC885;
+  --color-light-on-secondary-container: #663F00;
+  --color-light-tertiary: #00675E;
+  --color-light-on-tertiary: #BFFFF5;
+  --color-light-tertiary-container: #91FEEF;
+  --color-light-on-tertiary-container: #006259;
+  --color-light-error: #B41340;
+  --color-light-on-error: #FFEFEF;
+  --color-light-error-container: #F74B6D;
+  --color-light-on-error-container: #510017;
+  --color-light-background: #FCF4F7;
+  --color-light-on-background: #312E30;
+  --color-light-surface: #FCF4F7;
+  --color-light-surface-dim: #DBD2D6;
+  --color-light-surface-bright: #FCF4F7;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F7EFF2;
+  --color-light-surface-container: #EEE6EA;
+  --color-light-surface-container-high: #E9E0E4;
+  --color-light-surface-container-highest: #E3DBDF;
+  --color-light-on-surface: #312E30;
+  --color-light-surface-variant: #E3DBDF;
+  --color-light-on-surface-variant: #5F5A5D;
+  --color-light-outline: #7B7578;
+  --color-light-outline-variant: #B2ABAE;
+  --color-light-inverse-surface: #100D10;
+  --color-light-inverse-on-surface: #A19B9E;
+  --color-light-inverse-primary: #FD5FA0;
+  --color-light-shadow: #000000;
+  --color-light-scrim: #000000;
+
+  --font-display: "Baloo 2", sans-serif;
+  --font-headline: "Baloo 2", sans-serif;
+  --font-title: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+  --font-label: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 20px;
+  --spacing-section: 24px;
+  --spacing-page-margin: 20px;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+}
+
+@layer utilities {
+  .text-display-lg {
+    font-size: 36px;
+    line-height: 42px;
+    letter-spacing: -0.5px;
+    font-weight: 700;
+  }
+  .text-display-lg-mobile {
+    font-size: 28px;
+    line-height: 34px;
+    letter-spacing: -0.25px;
+    font-weight: 700;
+  }
+  .text-headline-lg {
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: -0.25px;
+    font-weight: 700;
+  }
+  .text-headline-md {
+    font-size: 20px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    font-weight: 700;
+  }
+  .text-title-md {
+    font-size: 16px;
+    line-height: 22px;
+    letter-spacing: 0px;
+    font-weight: 700;
+  }
+  .text-body-md {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    font-weight: 500;
+  }
+  .text-body-sm {
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0px;
+    font-weight: 500;
+  }
+  .text-label-lg {
+    font-size: 14px;
+    line-height: 18px;
+    letter-spacing: 0.1px;
+    font-weight: 700;
+  }
+  .text-label-sm {
+    font-size: 11px;
+    line-height: 14px;
+    letter-spacing: 0.2px;
+    font-weight: 700;
+  }
+  .text-mono-md {
+    font-size: 13px;
+    line-height: 18px;
+    letter-spacing: 0px;
+    font-weight: 700;
+  }
+  .text-mono-sm {
+    font-size: 11px;
+    line-height: 14px;
+    letter-spacing: 0px;
+    font-weight: 700;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.h-22 {
+  height: 5.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
