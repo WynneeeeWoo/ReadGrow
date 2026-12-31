@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 240" width="180" height="240" role="img" aria-label="Custom book cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFECF4"/>
+      <stop offset="1" stop-color="#FFD9E3"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="174" height="234" rx="12" fill="url(#bg)" stroke="#312E30" stroke-width="6"/>
+  <rect x="14" y="14" width="152" height="212" rx="8" fill="none" stroke="#AD1C62" stroke-width="2"/>
+  <circle cx="90" cy="112" r="54" fill="#FFECF4" stroke="#312E30" stroke-width="4"/>
+  <path d="M48 92 Q68 82 88 94 Q108 82 132 92 L132 138 Q108 128 88 140 Q68 128 48 138 Z" fill="#FFFFFF" stroke="#312E30" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="88" y1="94" x2="88" y2="140" stroke="#312E30" stroke-width="4"/>
+  <polygon points="122,48 125,55 133,56 127,61 129,69 122,65 115,69 117,61 111,56 119,55" fill="#FFC83D" stroke="#312E30" stroke-width="2" stroke-linejoin="round"/>
+  <text x="90" y="44" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#4B0026">MY READING</text>
+  <text x="90" y="182" text-anchor="middle" font-family="PingFang SC, Arial, sans-serif" font-size="20" font-weight="700" fill="#312E30">阅读成长</text>
+  <text x="90" y="206" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#AD1C62">READ &amp; GROW</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 240" role="img" aria-label="The Wild Robot book cover" width="180" height="240">
+  <defs>
+    <linearGradient id="forestBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1E6A67"/>
+      <stop offset="0.55" stop-color="#4DB093"/>
+      <stop offset="1" stop-color="#B8EBCF"/>
+    </linearGradient>
+  </defs>
+  <rect width="180" height="240" fill="url(#forestBg)"/>
+  <circle cx="137" cy="98" r="23" fill="#E9F9D9" opacity="0.7"/>
+
+  <g fill="#237566" opacity="0.85">
+    <path d="M12 178 L36 88 L60 178 Z"/>
+    <path d="M0 190 L23 111 L46 190 Z"/>
+    <path d="M124 180 L147 85 L170 180 Z"/>
+    <path d="M143 190 L165 112 L187 190 Z"/>
+  </g>
+  <g fill="#18564F">
+    <rect x="33" y="144" width="6" height="52"/>
+    <rect x="144" y="143" width="6" height="54"/>
+    <path d="M4 150 L22 82 L40 150 Z" opacity="0.75"/>
+    <path d="M151 157 L168 92 L185 157 Z" opacity="0.75"/>
+  </g>
+  <path d="M0 182 Q46 164 90 180 T180 176 L180 240 L0 240 Z" fill="#2E846C"/>
+  <path d="M0 207 Q50 190 100 205 T180 198 L180 240 L0 240 Z" fill="#1F6454"/>
+
+  <g stroke="#173F3B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M90 80 V71"/>
+    <circle cx="90" cy="68" r="5" fill="#FFD86B"/>
+    <path d="M73 142 L48 127 L44 142 L66 158" fill="#CBE8DC"/>
+    <path d="M107 142 L132 125 L138 139 L115 158" fill="#CBE8DC"/>
+    <circle cx="44" cy="140" r="6" fill="#F6D88B"/>
+    <circle cx="138" cy="137" r="6" fill="#F6D88B"/>
+    <path d="M78 185 V204 H68" fill="none" stroke-width="8"/>
+    <path d="M102 185 V204 H112" fill="none" stroke-width="8"/>
+    <rect x="64" y="80" width="52" height="43" rx="11" fill="#F3F6E9"/>
+    <rect x="71" y="90" width="38" height="23" rx="8" fill="#214F4B" stroke="none"/>
+    <circle cx="82" cy="101" r="5" fill="#9CF6D2" stroke="none"/>
+    <circle cx="98" cy="101" r="5" fill="#9CF6D2" stroke="none"/>
+    <circle cx="80.5" cy="99.5" r="1.8" fill="#FFFFFF" stroke="none"/>
+    <circle cx="96.5" cy="99.5" r="1.8" fill="#FFFFFF" stroke="none"/>
+    <path d="M85 108 Q90 112 95 108" fill="none" stroke="#9CF6D2" stroke-width="2"/>
+    <rect x="68" y="129" width="44" height="57" rx="10" fill="#DDF1E5"/>
+    <rect x="77" y="139" width="26" height="24" rx="5" fill="#74CBAE" stroke-width="2.5"/>
+    <path d="M90 158 C80 154 82 144 91 144 C99 146 99 154 90 158 Z" fill="#1E6A55" stroke="none"/>
+    <path d="M75 174 H105" fill="none" stroke="#7DAFA0" stroke-width="2.5"/>
+  </g>
+
+  <g fill="#F4C67A" stroke="#173F3B" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M20 198 L25 184 L39 182 L48 188 L52 181 L54 189 L48 195 L45 211 L41 211 L40 199 L29 199 L27 211 L23 211 L23 196 Z"/>
+    <path d="M28 182 L26 174 L31 180 M35 181 L38 173 L39 182" fill="none"/>
+  </g>
+  <g fill="#FFF7E6" stroke="#173F3B" stroke-width="2.2">
+    <ellipse cx="145" cy="206" rx="11" ry="8"/>
+    <circle cx="153" cy="199" r="7"/>
+    <ellipse cx="150" cy="188" rx="3" ry="8" transform="rotate(-10 150 188)"/>
+    <ellipse cx="156" cy="189" rx="3" ry="8" transform="rotate(12 156 189)"/>
+    <circle cx="155" cy="198" r="1.3" fill="#173F3B" stroke="none"/>
+  </g>
+
+  <g fill="none" stroke="#9BE3B8" stroke-width="2.5" stroke-linecap="round">
+    <path d="M12 225 Q18 207 30 201 M17 216 L10 211 M21 210 L16 204 M26 206 L25 199"/>
+    <path d="M169 225 Q161 209 151 203 M164 216 L172 211 M160 210 L166 204"/>
+  </g>
+
+  <rect x="10" y="10" width="160" height="61" rx="10" fill="#113D3A" stroke="#F7DA84" stroke-width="2.5"/>
+  <text x="90" y="35" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="800" letter-spacing="1.2" fill="#FFF3CB">THE WILD</text>
+  <text x="91" y="62" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="900" letter-spacing="3" fill="#FFD96B">ROBOT</text>
+
+  <rect x="4" y="4" width="172" height="232" rx="11" fill="none" stroke="#173F3B" stroke-width="6"/>
+  <rect x="7" y="7" width="166" height="226" rx="8" fill="none" stroke="#F7DA84" stroke-width="2"/>
+</svg>

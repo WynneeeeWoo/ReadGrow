@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Cute pixel-style orange fox with an explorer scarf" width="200" height="200">
+  <defs>
+    <linearGradient id="foxBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF7C7"/>
+      <stop offset="1" stop-color="#D5F8E8"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFAE52"/>
+      <stop offset="1" stop-color="#F57C32"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="28" fill="url(#foxBg)"/>
+  <circle cx="100" cy="105" r="77" fill="#FFFFFF" opacity="0.48"/>
+
+  <g fill="#7DDCB5" stroke="#312E30" stroke-width="2.5">
+    <rect x="27" y="48" width="10" height="10"/>
+    <rect x="37" y="38" width="10" height="10"/>
+    <rect x="157" y="40" width="10" height="10" fill="#FFD15C"/>
+    <rect x="167" y="50" width="10" height="10" fill="#FFD15C"/>
+  </g>
+  <g fill="#FF7BA9">
+    <path d="M40 98 h6 v-6 h6 v6 h6 v-6 h6 v6 h6 v6 h-6 v6 h-6 v6 h-6 v-6 h-6 v-6 h-6z" transform="translate(-14 0) scale(0.75)"/>
+    <path d="M160 88 h5 v-5 h5 v5 h5 v-5 h5 v5 h5 v5 h-5 v5 h-5 v5 h-5 v-5 h-5 v-5 h-5z"/>
+  </g>
+
+  <ellipse cx="100" cy="176" rx="52" ry="9" fill="#C5B77B" opacity="0.3"/>
+
+  <g stroke="#312E30" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M138 145 C165 139 174 119 166 103 C157 113 149 115 141 119 Z" fill="#F58238"/>
+    <path d="M166 103 C172 113 169 124 161 130 L153 116 Z" fill="#FFF6E8" stroke-width="3"/>
+
+    <path d="M68 149 L68 164 H88 L88 152 M112 152 L112 164 H132 L132 149" fill="#D96428"/>
+    <path d="M72 117 Q62 140 74 154 H126 Q138 140 128 117 Z" fill="url(#orange)"/>
+    <ellipse cx="100" cy="140" rx="16" ry="13" fill="#FFF1D6" stroke="none"/>
+
+    <path d="M46 83 L42 33 L82 57 Z" fill="url(#orange)"/>
+    <path d="M154 83 L158 33 L118 57 Z" fill="url(#orange)"/>
+    <path d="M50 66 L49 45 L69 59 Z" fill="#FF9EB5" stroke-width="3"/>
+    <path d="M150 66 L151 45 L131 59 Z" fill="#FF9EB5" stroke-width="3"/>
+
+    <path d="M44 88 L50 67 L68 55 L132 55 L150 67 L156 88 L150 115 L128 126 L72 126 L50 115 Z" fill="url(#orange)"/>
+    <path d="M48 98 Q66 91 85 108 L100 120 L115 108 Q134 91 152 98 L150 114 L128 126 L72 126 L50 114 Z" fill="#FFF5E4" stroke="none"/>
+    <path d="M54 103 Q73 99 100 121 Q127 99 146 103" fill="none" stroke="#FFF5E4" stroke-width="8"/>
+
+    <rect x="66" y="81" width="13" height="15" rx="3" fill="#312E30"/>
+    <rect x="121" y="81" width="13" height="15" rx="3" fill="#312E30"/>
+    <rect x="69" y="83" width="4" height="5" fill="#FFFFFF" stroke="none"/>
+    <rect x="124" y="83" width="4" height="5" fill="#FFFFFF" stroke="none"/>
+    <rect x="57" y="101" width="12" height="6" rx="3" fill="#FF829F" stroke="none"/>
+    <rect x="131" y="101" width="12" height="6" rx="3" fill="#FF829F" stroke="none"/>
+    <path d="M95 101 H105 L100 107 Z" fill="#312E30"/>
+    <path d="M93 111 Q100 116 107 111" fill="none" stroke-width="3"/>
+
+    <path d="M61 121 Q100 132 139 121 L137 137 Q100 147 63 137 Z" fill="#38B89B"/>
+    <path d="M115 134 L131 156 L117 158 L108 138 Z" fill="#2EA488"/>
+    <path d="M78 127 L84 128 M104 130 L110 130" stroke="#B8F4DF" stroke-width="3"/>
+  </g>
+
+  <g fill="#312E30">
+    <rect x="24" y="132" width="5" height="5"/>
+    <rect x="29" y="137" width="5" height="5"/>
+    <rect x="171" y="157" width="5" height="5"/>
+  </g>
+</svg>

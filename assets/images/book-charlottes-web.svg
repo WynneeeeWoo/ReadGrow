@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 240" role="img" aria-label="Charlotte's Web classic storybook cover" width="180" height="240">
+  <defs>
+    <linearGradient id="creamBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF9DF"/>
+      <stop offset="1" stop-color="#FFD9BA"/>
+    </linearGradient>
+    <linearGradient id="pigPink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFC2C2"/>
+      <stop offset="1" stop-color="#F48FA5"/>
+    </linearGradient>
+  </defs>
+  <rect width="180" height="240" fill="url(#creamBg)"/>
+  <circle cx="30" cy="100" r="16" fill="#FFE08A" opacity="0.7"/>
+
+  <g stroke="#7B3B32" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M7 151 L48 116 L89 151 Z" fill="#A9444B"/>
+    <rect x="14" y="151" width="68" height="55" fill="#E4746B"/>
+    <path d="M80 137 L119 108 L158 137 Z" fill="#B34D53"/>
+    <rect x="87" y="137" width="66" height="69" fill="#E98277"/>
+    <rect x="103" y="153" width="33" height="53" fill="#9C3D43"/>
+    <path d="M103 153 L136 206 M136 153 L103 206" stroke="#FFF0D2" stroke-width="4"/>
+    <rect x="40" y="138" width="16" height="15" rx="2" fill="#FFE7A8"/>
+  </g>
+
+  <g stroke="#B96B43" stroke-width="4" stroke-linecap="round">
+    <path d="M10 189 H170 M10 202 H170"/>
+    <path d="M24 179 V213 M66 179 V213 M156 179 V213"/>
+  </g>
+  <ellipse cx="90" cy="216" rx="84" ry="17" fill="#F7CB72"/>
+  <g stroke="#D6973D" stroke-width="2" stroke-linecap="round">
+    <path d="M20 217 l9 -4 M35 223 l8 -5 M132 221 l10 -5 M151 216 l8 -3 M61 226 l8 -4"/>
+  </g>
+
+  <g stroke="#8C6A73" stroke-width="1.7" fill="none" opacity="0.95">
+    <path d="M68 77 L165 74 M68 77 L168 130 M68 77 L151 166 M68 77 L112 174 M68 77 L68 181 M68 77 L167 77"/>
+    <path d="M68 77 L76 87 L88 85 L98 92 L108 89 L119 97 L130 96 L139 106 L150 110 L158 121"/>
+    <path d="M68 77 L82 99 L95 99 L108 108 L122 109 L133 120 L145 124 L154 137"/>
+    <path d="M76 87 L82 99 L83 112 L96 119 L97 133 L111 138 L116 151"/>
+    <path d="M68 77 L103 82 L102 102 L122 100 L124 121 L143 119 L145 142"/>
+  </g>
+  <path d="M133 101 V127" stroke="#5B2A35" stroke-width="1.8"/>
+  <g stroke="#3B222C" stroke-width="2" stroke-linecap="round">
+    <ellipse cx="133" cy="134" rx="6.5" ry="8" fill="#5B3145"/>
+    <circle cx="133" cy="126" r="4.5" fill="#5B3145"/>
+    <path d="M127 130 L120 125 M127 134 L118 134 M128 138 L121 143 M139 130 L146 125 M139 134 L148 134 M138 138 L145 143"/>
+    <circle cx="131.5" cy="125.5" r="1" fill="#FFFFFF" stroke="none"/>
+    <circle cx="134.5" cy="125.5" r="1" fill="#FFFFFF" stroke="none"/>
+  </g>
+
+  <g stroke="#6E3540" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42 183 Q30 178 32 169 Q34 164 39 168" fill="none"/>
+    <ellipse cx="79" cy="190" rx="43" ry="27" fill="url(#pigPink)"/>
+    <rect x="49" y="207" width="12" height="15" rx="4" fill="#EC839C"/>
+    <rect x="91" y="209" width="12" height="14" rx="4" fill="#EC839C"/>
+    <path d="M71 157 L65 140 L86 151 Z" fill="#F596AC"/>
+    <path d="M105 153 L119 139 L118 162 Z" fill="#F596AC"/>
+    <ellipse cx="93" cy="177" rx="29" ry="27" fill="url(#pigPink)"/>
+    <ellipse cx="96" cy="186" rx="13" ry="9" fill="#FFABB9"/>
+    <ellipse cx="91.5" cy="186" rx="2" ry="3.2" fill="#9B465B" stroke="none"/>
+    <ellipse cx="100.5" cy="186" rx="2" ry="3.2" fill="#9B465B" stroke="none"/>
+    <circle cx="83" cy="173" r="3.5" fill="#3D2630" stroke="none"/>
+    <circle cx="106" cy="172" r="3.5" fill="#3D2630" stroke="none"/>
+    <circle cx="84" cy="171.8" r="1.2" fill="#FFFFFF" stroke="none"/>
+    <circle cx="107" cy="170.8" r="1.2" fill="#FFFFFF" stroke="none"/>
+    <ellipse cx="76" cy="183" rx="6" ry="3.5" fill="#FF7897" stroke="none" opacity="0.55"/>
+    <path d="M116 195 Q123 199 127 194" fill="none" stroke-width="2.2"/>
+  </g>
+
+  <rect x="9" y="9" width="162" height="59" rx="9" fill="#FFF8E5" stroke="#9E3E49" stroke-width="2.5"/>
+  <text x="90" y="35" text-anchor="middle" font-family="Georgia, serif" font-size="19.5" font-weight="700" fill="#8E2F3F">CHARLOTTE'S</text>
+  <text x="92" y="60" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" letter-spacing="5" fill="#5B2A24">WEB</text>
+
+  <rect x="4" y="4" width="172" height="232" rx="10" fill="none" stroke="#7B3B32" stroke-width="3"/>
+</svg>
