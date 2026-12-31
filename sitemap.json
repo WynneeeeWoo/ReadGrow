@@ -1,0 +1,9 @@
+{
+  "desc": "Read & Grow 阅读成长星球页面索引",
+  "rules": [
+    {
+      "action": "allow",
+      "page": "*"
+    }
+  ]
+}
