@@ -1,0 +1,158 @@
+<view class="view-root">
+  <view class="header-group">
+    <view class="header-copy flex-col">
+      <text class="t-display">个人信息与设置</text>
+      <text class="t-small text-muted">Settings</text>
+    </view>
+  </view>
+
+  <view class="card flex-row gap-md profile-card">
+    <image class="profile-avatar" src="{{avatarUrl}}" mode="aspectFill" />
+    <view class="grow flex-col gap-xs profile-info">
+      <view class="flex-row space-between gap-xs">
+        <text class="t-headline profile-name grow truncate">Wynne · 三年级B班</text>
+        <view class="pill pill-mint shrink-0 verified-pill">
+          <image class="icon icon-xs" src="/assets/icons/verified.svg" mode="aspectFit" />
+          <text>Verified</text>
+        </view>
+      </view>
+      <text class="t-small text-muted school-text">Sunny Primary School · Guardian Linked 家长已绑定</text>
+    </view>
+  </view>
+
+  <view class="flex-col gap-md section-block">
+    <view class="flex-row space-between gap-sm section-header">
+      <view class="flex-row gap-xs grow header-left">
+        <image class="icon icon-md shrink-0" src="/assets/icons/book.svg" mode="aspectFit" />
+        <text class="section-title">Campus Library · 校园图书馆</text>
+      </view>
+      <text class="t-mono text-primary shrink-0">{{displayedPicks.length}} PICKS</text>
+    </view>
+
+    <view class="card flex-col gap-md">
+      <view class="search-wrap">
+        <image class="icon icon-sm search-icon" src="/assets/icons/search.svg" mode="aspectFit" />
+        <input class="search-input" value="{{searchQuery}}" placeholder="Search library shelf (e.g. A-04)... 搜索书架位置" placeholder-class="search-placeholder" bindinput="onSearchInput" />
+      </view>
+
+      <view wx:if="{{displayedPicks.length === 0}}" class="empty-pick">
+        <text class="t-small text-muted">No matching shelf found for "{{searchQuery}}". Try A-04, B-11, or C-02.</text>
+      </view>
+
+      <view wx:for="{{displayedPicks}}" wx:key="id" class="pick-row flex-row gap-sm {{index === 0 ? 'pick-first' : 'pick-other'}}">
+        <image class="pick-cover" src="{{item.coverUrl}}" mode="aspectFit" />
+        <view class="grow flex-col gap-xs pick-info">
+          <view class="flex-row space-between gap-xs pick-meta-row">
+            <view class="pill pill-mint shelf-pill shrink-0">
+              <text class="t-mono">{{item.shelfCode}}</text>
+            </view>
+            <text class="t-label status-label">{{item.pinned ? 'Pinned 已收藏' : item.statusLabel}}</text>
+          </view>
+          <text class="t-title pick-title">{{item.title}}</text>
+          <text class="t-small text-muted location-text">{{item.locationText}}</text>
+        </view>
+        <view class="pin-btn {{item.pinned ? 'pin-btn-pinned' : 'pin-btn-unpinned'}}" role="button" hover-class="btn-hover" aria-label="Pin {{item.shelfCode}}" data-id="{{item.id}}" bindtap="onPinTap">
+          <image class="icon icon-sm" src="{{item.pinned ? '/assets/icons/check.svg' : '/assets/icons/pin.svg'}}" mode="aspectFit" />
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="flex-col gap-md section-block">
+    <view class="flex-row gap-xs section-header">
+      <image class="icon icon-md" src="/assets/icons/shield.svg" mode="aspectFit" />
+      <text class="section-title">家长管控 · Parent Controls</text>
+    </view>
+
+    <view class="card controls-card">
+      <view class="control-row flex-row space-between gap-md">
+        <view class="control-copy flex-col grow">
+          <text class="t-title">家长管理模式</text>
+          <text class="t-small text-muted">Parent Mode · 控制下方权限</text>
+        </view>
+        <switch class="shrink-0" checked="{{parentControls.parentModeActive}}" color="#FF6FA7" bindchange="onParentModeSwitch" />
+      </view>
+
+      <picker class="setting-picker" mode="selector" range="{{visibilityOptions}}" value="{{visibilityIndex}}" bindchange="onVisibilityChange">
+        <view class="control-row flex-row space-between gap-sm picker-control-row">
+          <view class="control-copy flex-col grow">
+            <text class="t-title">社群可见范围</text>
+            <text class="t-small text-muted">Circle Visibility</text>
+          </view>
+          <view class="picker-value flex-row shrink-0">
+            <text class="picker-current">{{parentControls.circleVisibility}}</text>
+            <image class="icon icon-xs chevron-down" src="/assets/icons/chevron-right.svg" mode="aspectFit" />
+          </view>
+        </view>
+      </picker>
+
+      <picker class="setting-picker" mode="selector" range="{{postingOptions}}" value="{{postingIndex}}" bindchange="onPostingChange">
+        <view class="control-row flex-row space-between gap-sm picker-control-row">
+          <view class="control-copy flex-col grow">
+            <text class="t-title">发布权限</text>
+            <text class="t-small text-muted">Posting Permission (Moderated)</text>
+          </view>
+          <view class="picker-value flex-row shrink-0">
+            <text class="picker-current">{{parentControls.postingPermission}}</text>
+            <image class="icon icon-xs chevron-down" src="/assets/icons/chevron-right.svg" mode="aspectFit" />
+          </view>
+        </view>
+      </picker>
+
+      <view class="control-row flex-row space-between gap-md">
+        <view class="control-copy flex-col grow">
+          <text class="t-title">Pet Snap 创作</text>
+          <text class="t-small text-muted">Virtual Stickers Only (No Photos)</text>
+        </view>
+        <view class="switch-wrap shrink-0">
+          <switch checked="{{parentControls.virtualStickersOnly}}" color="#FF6FA7" bindchange="onToggleStickers" />
+        </view>
+      </view>
+
+      <view class="control-row playtime-row flex-col gap-sm">
+        <view class="control-copy flex-col">
+          <text class="t-title">每日宠物娱乐时长</text>
+          <text class="t-small text-muted">Daily Pet Playtime · 阅读打卡不受限制</text>
+        </view>
+        <view class="slider-box">
+          <view class="flex-row space-between slider-meta">
+            <text class="t-small text-muted">今日已用 {{parentControls.usedEntertainmentMinutes}}m</text>
+            <text class="limit-current">{{parentControls.dailyLimitMinutes}} 分钟 / 天</text>
+          </view>
+          <slider
+            class="limit-slider"
+            min="5"
+            max="45"
+            step="5"
+            value="{{parentControls.dailyLimitMinutes}}"
+            activeColor="#FF6FA7"
+            backgroundColor="#E9E0E4"
+            block-color="#FFFFFF"
+            block-size="22"
+            bindchange="onLimitChange"
+          />
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="flex-col gap-md section-block">
+    <view class="safety-box flex-row gap-sm">
+      <image class="icon icon-md shrink-0" src="/assets/icons/lock.svg" mode="aspectFit" />
+      <text class="t-small safety-text grow"><text class="safety-strong">Child Safety Baseline:</text> No stranger DMs, no public popularity rankings, no in-app purchases.</text>
+    </view>
+
+    <view class="more-settings-row flex-row space-between" role="button" hover-class="more-row-hover" bindtap="onMoreSettings">
+      <view class="flex-row gap-xs">
+        <image class="icon icon-md" src="/assets/icons/settings.svg" mode="aspectFit" />
+        <text class="t-title">更多设置</text>
+      </view>
+      <view class="flex-row gap-xs shrink-0">
+        <text class="t-small text-muted">重置演示数据</text>
+        <image class="icon icon-sm" src="/assets/icons/chevron-right.svg" mode="aspectFit" />
+      </view>
+    </view>
+
+    <view wx:if="{{parentControls.parentModeActive}}" class="exit-btn" role="button" hover-class="btn-hover" bindtap="onExitParent">Exit Parent Mode 退出家长管理</view>
+  </view>
+</view>

@@ -1,0 +1,302 @@
+.title-row {
+  align-items: baseline;
+}
+
+.section-header {
+  align-items: center;
+}
+
+.section-block {
+  width: 100%;
+}
+
+.header-left {
+  align-items: center;
+  min-width: 0;
+}
+
+.section-title {
+  font-size: 28rpx;
+  line-height: 1.35;
+  font-weight: 800;
+  color: #312e30;
+}
+
+.profile-card {
+  align-items: center;
+}
+
+.profile-avatar {
+  width: 108rpx;
+  height: 108rpx;
+  border-radius: 50%;
+  border: 4rpx solid #312e30;
+  background: #ffecf4;
+  flex: 0 0 108rpx;
+}
+
+.profile-info {
+  min-width: 0;
+}
+
+.profile-name {
+  font-size: 30rpx;
+}
+
+.school-text {
+  word-break: break-word;
+}
+
+.search-wrap {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 24rpx;
+  z-index: 2;
+}
+
+.search-input {
+  width: 100%;
+  min-height: 80rpx;
+  padding: 16rpx 24rpx 16rpx 70rpx;
+  border: 4rpx solid #312e30;
+  border-radius: 20rpx;
+  background: #f7eff2;
+  color: #312e30;
+  font-size: 22rpx;
+}
+
+.search-placeholder {
+  color: #8d8389;
+  font-size: 21rpx;
+}
+
+.empty-pick {
+  border: 4rpx solid #e5d6de;
+  border-radius: 18rpx;
+  background: #f7eff2;
+  padding: 22rpx;
+  text-align: center;
+}
+
+.pick-row {
+  width: 100%;
+  border: 4rpx solid #312e30;
+  border-radius: 20rpx;
+  padding: 18rpx;
+  align-items: center;
+}
+
+.pick-first {
+  background: #ffe4ec;
+}
+
+.pick-other {
+  background: #f7eff2;
+}
+
+.pick-cover {
+  width: 96rpx;
+  height: 128rpx;
+  border: 4rpx solid #312e30;
+  border-radius: 10rpx;
+  background: #ffecef;
+  flex: 0 0 96rpx;
+}
+
+.pick-info {
+  min-width: 0;
+}
+
+.pick-meta-row {
+  flex-wrap: wrap;
+}
+
+.shelf-pill {
+  padding: 5rpx 12rpx;
+}
+
+.shelf-pill .t-mono {
+  font-size: 19rpx;
+}
+
+.status-label {
+  font-size: 20rpx;
+  color: #006259;
+  white-space: nowrap;
+}
+
+.pick-title {
+  font-size: 26rpx;
+  word-break: break-word;
+}
+
+.location-text {
+  word-break: break-word;
+}
+
+.pin-btn {
+  width: 72rpx;
+  height: 72rpx;
+  flex: 0 0 72rpx;
+  margin: 0;
+  padding: 0;
+  border-radius: 50%;
+  border: 4rpx solid #312e30;
+  box-shadow: 0 4rpx 0 #312e30;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pin-btn-pinned {
+  background: #91feef;
+}
+
+.pin-btn-unpinned {
+  background: #ff6fa7;
+}
+
+.controls-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.control-row {
+  width: 100%;
+  padding: 24rpx 24rpx;
+  border-bottom: 4rpx solid #e9e0e4;
+  align-items: center;
+}
+
+.control-copy {
+  min-width: 0;
+  flex: 1 1 0;
+}
+
+.setting-picker {
+  display: block;
+  width: 100%;
+  background: transparent;
+}
+
+.picker-control-row {
+  align-items: center;
+}
+
+.picker-value {
+  max-width: 50%;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6rpx;
+}
+
+.picker-current {
+  font-size: 21rpx;
+  line-height: 1.35;
+  font-weight: 600;
+  color: #5f5a5d;
+  text-align: right;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.chevron-down {
+  transform: rotate(90deg);
+  flex: 0 0 26rpx;
+}
+
+.switch-wrap {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+.playtime-row {
+  align-items: stretch;
+  border-bottom: 0 !important;
+}
+
+.slider-box {
+  width: 100%;
+  background: #f7eff2;
+  border-radius: 20rpx;
+  padding: 16rpx 22rpx 10rpx;
+}
+
+.slider-meta {
+  margin-bottom: 4rpx;
+}
+
+.limit-current {
+  font-size: 24rpx;
+  font-weight: 700;
+  color: #ad1c62;
+}
+
+.limit-slider {
+  width: 100%;
+  margin: 0;
+}
+
+.safety-box {
+  background: #91feef;
+  color: #006259;
+  border: 4rpx solid #312e30;
+  border-radius: 24rpx;
+  padding: 22rpx;
+  align-items: flex-start;
+}
+
+.safety-text {
+  color: #006259;
+  word-break: break-word;
+}
+
+.safety-strong {
+  font-weight: 800;
+}
+
+.reset-btn,
+.exit-btn {
+  width: 100%;
+  min-height: 88rpx;
+  padding: 18rpx 24rpx;
+  border-radius: 22rpx;
+  border: 4rpx solid #312e30;
+  box-shadow: 0 6rpx 0 #312e30;
+  font-size: 25rpx;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.reset-btn {
+  background: #ffffff;
+  color: #312e30;
+}
+
+.exit-btn {
+  background: #f74b6d;
+  color: #ffffff;
+}
+
+.more-settings-row {
+  width: 100%;
+  background: #ffffff;
+  border: 3rpx solid #312e30;
+  border-radius: 22rpx;
+  padding: 20rpx 24rpx;
+}
+
+.more-row-hover {
+  background: #f7eff2;
+  opacity: 0.85;
+}

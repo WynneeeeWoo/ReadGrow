@@ -1,0 +1,27 @@
+.app-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #fcf4f7;
+}
+
+.page-bottom-space {
+  height: calc(156rpx + env(safe-area-inset-bottom));
+}
+
+.app-toast {
+  position: fixed;
+  left: 40rpx;
+  right: 40rpx;
+  bottom: calc(164rpx + env(safe-area-inset-bottom));
+  z-index: 120;
+  padding: 18rpx 24rpx;
+  border-radius: 22rpx;
+  background: #312e30;
+  color: #fff8fb;
+  border: 4rpx solid #312e30;
+  box-shadow: 0 6rpx 0 #ff6fa7;
+  font-size: 22rpx;
+  line-height: 1.4;
+  font-weight: 700;
+  text-align: center;
+}

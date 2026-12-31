@@ -1,0 +1,37 @@
+<view class="modal-mask" bindtap="onClose" catchtouchmove="noop">
+  <view class="modal-card" catchtap="noop">
+    <scroll-view scroll-y class="modal-scroll">
+      <view class="modal-body">
+        <view class="flex-row space-between">
+          <text class="t-headline">Dress Up 宠物装扮</text>
+          <view class="icon-btn" hover-class="btn-hover" bindtap="onClose" aria-label="Close Dress Up">
+            <image class="icon icon-md" src="/assets/icons/close.svg" mode="aspectFit" />
+          </view>
+        </view>
+
+        <view class="dress-grid">
+          <view
+            wx:for="{{list}}"
+            wx:key="id"
+            class="dress-item {{!item.unlocked ? 'dress-locked' : (item.isEquipped ? 'dress-equipped' : 'dress-unlocked')}}"
+            hover-class="{{item.unlocked ? 'btn-hover' : ''}}"
+            data-id="{{item.id}}"
+            data-equipped="{{item.isEquipped}}"
+            bindtap="onSelectAccessory"
+          >
+            <view class="flex-row space-between dress-item-top">
+              <image class="icon icon-lg" src="{{item.iconPath}}" mode="aspectFit" />
+              <text class="t-label">{{!item.unlocked ? 'Locked' : (item.isEquipped ? 'Equipped' : 'Wear')}}</text>
+            </view>
+            <text class="t-title dress-name">{{item.nameZh}}</text>
+            <text class="t-small text-muted dress-hint">{{item.unlockHint}}</text>
+          </view>
+        </view>
+
+        <view class="btn btn-pill btn-primary dress-done-btn" hover-class="btn-hover" bindtap="onClose">
+          Done 完成
+        </view>
+      </view>
+    </scroll-view>
+  </view>
+</view>

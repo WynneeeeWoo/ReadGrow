@@ -1,0 +1,89 @@
+<view class="app-page">
+  <pet-home
+    id="pet-view"
+    wx:if="{{state.activeTab === 'pet'}}"
+    pet="{{state.pet}}"
+    equipped-accessory="{{equippedAccessory}}"
+    today-minutes="{{state.todayMinutes}}"
+    daily-goal-minutes="{{state.dailyGoalMinutes}}"
+    current-book="{{currentBook}}"
+    bind:openactions="onOpenPetActions"
+    bind:log="onOpenLogModal"
+    bind:openbooks="onOpenReadingSpace"
+  />
+
+  <reading-space
+    id="books-view"
+    wx:if="{{state.activeTab === 'books'}}"
+    weekly-minutes="{{state.weeklyMinutes}}"
+    books-read-count="{{state.booksReadCount}}"
+    books="{{state.books}}"
+    bind:log="onOpenLogModal"
+    bind:start="onStartReadingBook"
+  />
+
+  <circles
+    id="circles-view"
+    wx:if="{{state.activeTab === 'circles'}}"
+    posts="{{state.posts}}"
+    posting-permission="{{state.parentControls.postingPermission}}"
+    bind:cheer="onToggleCheer"
+    bind:want="onToggleWant"
+    bind:share="onOpenPetSnap"
+  />
+
+  <settings-view
+    id="settings-view"
+    wx:if="{{state.activeTab === 'settings'}}"
+    avatar-url="{{state.pet.avatarUrl}}"
+    library-picks="{{state.libraryPicks}}"
+    parent-controls="{{state.parentControls}}"
+    bind:pin="onTogglePinShelf"
+    bind:selectvisibility="onSelectVisibility"
+    bind:selectposting="onSelectPosting"
+    bind:setparentmode="onSetParentMode"
+    bind:togglestickers="onToggleVirtualStickers"
+    bind:adjustlimit="onAdjustLimit"
+    bind:exitparent="onExitParentMode"
+    bind:reset="onResetDemo"
+  />
+
+  <view class="page-bottom-space"></view>
+
+  <bottom-tab-bar
+    active-tab="{{state.activeTab}}"
+    has-unread-circles="{{state.hasUnreadCircles}}"
+    bind:select="onSelectTab"
+  />
+
+  <log-modal
+    id="log-modal"
+    wx:if="{{modals.log}}"
+    books="{{state.books}}"
+    initial-book-id="{{logModalBookId}}"
+    bind:close="onCloseLogModal"
+    bind:save="onSaveReadingLog"
+  />
+
+  <dress-modal
+    id="dress-modal"
+    wx:if="{{modals.dress}}"
+    accessories="{{state.accessories}}"
+    equipped-id="{{state.pet.equippedAccessoryId}}"
+    bind:close="onCloseDressUp"
+    bind:select="onSelectAccessory"
+  />
+
+  <snap-modal
+    id="snap-modal"
+    wx:if="{{modals.snap}}"
+    pet="{{state.pet}}"
+    current-book="{{currentBook}}"
+    today-minutes="{{state.todayMinutes}}"
+    parent-controls="{{state.parentControls}}"
+    bind:close="onClosePetSnap"
+    bind:share="onShareReadingCard"
+  />
+
+  <view wx:if="{{toast}}" class="app-toast">{{toast}}</view>
+</view>

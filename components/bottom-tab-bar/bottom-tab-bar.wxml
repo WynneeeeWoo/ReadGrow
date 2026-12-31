@@ -1,0 +1,17 @@
+<view class="btb-root">
+  <view class="btb-bar">
+    <view
+      wx:for="{{tabs}}"
+      wx:key="id"
+      id="tab-{{item.id}}"
+      class="btb-tab {{activeTab === item.id ? 'btb-tab-active' : ''}}"
+      hover-class="btn-hover"
+      bindtap="onSelectTab"
+      data-tab="{{item.id}}"
+    >
+      <view wx:if="{{item.id === 'circles' && hasUnreadCircles && activeTab !== 'circles'}}" class="btb-dot" />
+      <image class="icon icon-md" mode="aspectFit" src="/assets/icons/{{activeTab === item.id ? item.iconPink : item.icon}}.svg" />
+      <text class="t-label btb-label">{{item.label}}</text>
+    </view>
+  </view>
+</view>

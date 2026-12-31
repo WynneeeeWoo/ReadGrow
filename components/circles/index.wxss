@@ -1,0 +1,139 @@
+.safety-row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  width: 100%;
+  margin-top: -8rpx;
+}
+
+.safety-pill {
+  max-width: 100%;
+}
+
+.safety-pill-text {
+  white-space: normal;
+  word-break: break-all;
+}
+
+.feed-list {
+  width: 100%;
+}
+
+.feed-card {
+  box-sizing: border-box;
+}
+
+.avatar-round {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  border: 4rpx solid #312e30;
+  background: #ffecf4;
+  flex: 0 0 80rpx;
+}
+
+.header-left,
+.author-meta,
+.rec-text {
+  min-width: 0;
+}
+
+.badge-pill {
+  max-width: 38%;
+  overflow: hidden;
+}
+
+.rec-box {
+  width: 100%;
+  border: 4rpx solid #312e30;
+  border-radius: 20rpx;
+  padding: 20rpx;
+  box-sizing: border-box;
+  align-items: flex-start;
+}
+
+.rec-berry {
+  background: #ffe4ec;
+}
+
+.rec-soft {
+  background: #f7eff2;
+}
+
+.rec-cover {
+  width: 120rpx;
+  height: 160rpx;
+  border: 4rpx solid #312e30;
+  border-radius: 10rpx;
+  background: #ffecef;
+  flex: 0 0 120rpx;
+}
+
+.book-title,
+.quote-text {
+  word-break: break-word;
+}
+
+.footer-actions {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+  padding-top: 14rpx;
+  border-top: 2rpx solid #f0e6eb;
+  margin: 0;
+}
+
+.feed-action {
+  flex: 0 1 auto;
+  min-width: 0;
+  min-height: 64rpx;
+  margin: 0;
+  padding: 8rpx 14rpx;
+  border-radius: 16rpx;
+  background: transparent;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10rpx;
+  box-sizing: border-box;
+}
+
+.feed-action-cheer-on {
+  background: #fff0f5;
+}
+
+.feed-action-want-on {
+  background: #fef3c7;
+}
+
+.feed-action-hover {
+  opacity: 0.6;
+}
+
+.feed-action-icon {
+  width: 34rpx;
+  height: 34rpx;
+  flex: 0 0 34rpx;
+}
+
+.feed-action-label {
+  font-size: 22rpx;
+  line-height: 1.3;
+  font-weight: 600;
+  color: #5f5a5d;
+  white-space: nowrap;
+}
+
+.feed-action-pink-text {
+  color: #ad1c62;
+  font-weight: 700;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 36rpx 24rpx;
+}

@@ -1,0 +1,63 @@
+<view class="view-root">
+  <view class="header-group">
+    <view class="header-copy flex-col">
+      <text class="header-title-sm">My Circles</text>
+      <text class="t-small text-muted">我的阅读圈子</text>
+    </view>
+    <view class="header-compact-btn" role="button" hover-class="btn-hover" bindtap="onShareTap">
+      {{postingPermission === 'Read Only 仅浏览' ? '预览卡片' : '+ 分享'}}
+    </view>
+  </view>
+
+  <view class="safety-row">
+    <view class="pill pill-mint safety-pill">
+      <image class="icon icon-xs" src="/assets/icons/verified.svg" mode="aspectFit" />
+      <text class="safety-pill-text">School Moderated · 学校审核保护</text>
+    </view>
+  </view>
+
+  <view class="seg-tabs" role="tablist">
+    <view class="seg-item {{selectedCircle === 'class' ? 'seg-item-active' : ''}}" role="tab" hover-class="btn-hover" data-circle="class" bindtap="onSelectCircle">Class 3B 班</view>
+    <view class="seg-item {{selectedCircle === 'grade' ? 'seg-item-active' : ''}}" role="tab" hover-class="btn-hover" data-circle="grade" bindtap="onSelectCircle">Grade 3 年级</view>
+    <view class="seg-item {{selectedCircle === 'interest' ? 'seg-item-active' : ''}}" role="tab" hover-class="btn-hover" data-circle="interest" bindtap="onSelectCircle">Sci-Fi 兴趣</view>
+  </view>
+
+  <view class="feed-list flex-col gap-lg">
+    <view wx:if="{{visiblePosts.length === 0}}" class="card empty-state">
+      <text class="t-small text-muted">No reading cards in this circle yet. Be the first to share!</text>
+    </view>
+
+    <view wx:for="{{visiblePosts}}" wx:key="id" class="card feed-card flex-col gap-md">
+      <view class="flex-row space-between gap-sm post-header">
+        <view class="flex-row gap-sm grow header-left">
+          <image class="avatar-round" src="{{item.avatarUrl}}" mode="aspectFill" />
+          <view class="grow flex-col author-meta">
+            <text class="t-title truncate">{{item.authorName}} · {{item.petName}}</text>
+            <text class="t-small text-muted truncate">{{item.classLabel}} · {{item.timeAgo}}</text>
+          </view>
+        </view>
+        <view class="pill badge-pill shrink-0 {{item.isBerry ? 'pill-berry' : 'pill-mint'}}">{{item.badgeText}}</view>
+      </view>
+
+      <view class="rec-box flex-row gap-md {{item.isBerry ? 'rec-berry' : 'rec-soft'}}">
+        <image class="rec-cover" src="{{item.bookCoverUrl}}" mode="aspectFit" />
+        <view class="grow flex-col gap-xs rec-text">
+          <text class="t-title book-title">{{item.bookTitle}}</text>
+          <text class="t-small quote-text">{{item.quote}}</text>
+        </view>
+      </view>
+
+      <view class="footer-actions">
+        <view class="feed-action {{item.cheered ? 'feed-action-cheer-on' : ''}}" role="button" hover-class="feed-action-hover" data-id="{{item.id}}" bindtap="onCheerTap">
+          <image class="feed-action-icon" src="{{item.cheered ? '/assets/icons/heart-pink.svg' : '/assets/icons/heart.svg'}}" mode="aspectFit" />
+          <text class="feed-action-label {{item.cheered ? 'feed-action-pink-text' : ''}}">{{item.cheerLabel}}</text>
+        </view>
+
+        <view class="feed-action {{item.savedToWant ? 'feed-action-want-on' : ''}}" role="button" hover-class="feed-action-hover" data-id="{{item.id}}" bindtap="onWantTap">
+          <image class="feed-action-icon" src="{{item.savedToWant ? '/assets/icons/pin-pink.svg' : '/assets/icons/pin.svg'}}" mode="aspectFit" />
+          <text class="feed-action-label {{item.savedToWant ? 'feed-action-pink-text' : ''}}">{{item.savedToWant ? 'Saved 已想读' : '+ Want 想读'}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

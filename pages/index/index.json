@@ -1,0 +1,13 @@
+{
+  "navigationBarTitleText": "Read & Grow 阅读星球",
+  "usingComponents": {
+    "bottom-tab-bar": "../../components/bottom-tab-bar/bottom-tab-bar",
+    "pet-home": "../../components/pet-home/pet-home",
+    "reading-space": "../../components/reading-space/index",
+    "circles": "../../components/circles/index",
+    "settings-view": "../../components/settings/index",
+    "log-modal": "../../components/log-modal/log-modal",
+    "dress-modal": "../../components/dress-modal/dress-modal",
+    "snap-modal": "../../components/snap-modal/snap-modal"
+  }
+}

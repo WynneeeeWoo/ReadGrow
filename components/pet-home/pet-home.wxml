@@ -1,0 +1,94 @@
+<view class="view-root ph-root">
+  <view class="ph-status">
+    <view class="flex-row space-between gap-sm">
+      <view class="flex-row gap-sm ph-name-wrap">
+        <text class="t-display ph-name truncate">{{pet.name}}</text>
+        <view class="pill pill-sunny shrink-0">
+          <text class="t-mono">LV.{{pet.level}}</text>
+        </view>
+      </view>
+      <view class="pill pill-mint ph-cat">
+        <image class="icon icon-xs" mode="aspectFit" src="/assets/icons/science.svg" />
+        <text>{{pet.category}}</text>
+      </view>
+    </view>
+
+    <view class="card ph-xp-card">
+      <view class="flex-row space-between">
+        <text class="t-label text-muted">Growth XP 成长值</text>
+        <text class="t-mono text-primary">{{pet.xp}} / {{pet.maxXp}} XP</text>
+      </view>
+      <view class="progress-track">
+        <view class="progress-fill" style="width: {{xpPercent}}%;"></view>
+      </view>
+    </view>
+  </view>
+
+  <view class="ph-stage">
+    <view class="flex-row space-between gap-sm">
+      <view class="pill pill-white habitat-pill">
+        <image class="icon icon-xs" mode="aspectFit" src="/assets/icons/leaf.svg" />
+        <text class="truncate ph-habitat-text">{{pet.habitat}}</text>
+      </view>
+      <view class="pill pill-berry ph-mood">
+        <image class="icon icon-xs" mode="aspectFit" src="/assets/icons/heart-pink.svg" />
+        <text class="mood-text">{{pet.mood}}</text>
+      </view>
+    </view>
+
+    <view class="ph-viewport">
+      <image class="ph-pet-img" mode="aspectFill" src="{{pet.avatarUrl}}" />
+
+      <view wx:if="{{equippedAccessory}}" class="pill pill-sunny ph-accessory">
+        <image class="icon icon-xs" mode="aspectFit" src="{{equippedAccessory.iconPath}}" />
+        <text>{{equippedAccessory.nameZh}}</text>
+      </view>
+
+      <view class="ph-bubble">
+        <image class="icon icon-md ph-bubble-icon" mode="aspectFit" src="/assets/icons/sparkles.svg" />
+        <text class="t-small ph-bubble-text clamp-2">{{pet.message}}</text>
+      </view>
+    </view>
+
+    <view class="pet-action-entry" role="button" hover-class="entry-hover" bindtap="onOpenActions">
+      <view class="flex-row gap-sm grow pet-action-left">
+        <image class="icon icon-lg" mode="aspectFit" src="/assets/icons/pets-pink.svg" />
+        <view class="flex-col">
+          <text class="pet-action-title">Pet Actions 宠物互动</text>
+          <text class="pet-action-sub">喂书 · 换装 · 拍照</text>
+        </view>
+      </view>
+      <image class="icon icon-md" mode="aspectFit" src="/assets/icons/chevron-right.svg" />
+    </view>
+  </view>
+
+  <view class="btn btn-pill btn-primary ph-log-btn" role="button" hover-class="btn-hover" bindtap="onLog">
+    <image class="icon icon-md" mode="aspectFit" src="/assets/icons/plus-circle.svg" />
+    <text class="ph-log-text">Log Reading Time 打卡今日阅读</text>
+  </view>
+
+  <view class="card ph-goal" role="button" hover-class="btn-hover" bindtap="onOpenBooks">
+    <view class="flex-row space-between gap-sm goal-header">
+      <view class="flex-row gap-xs grow goal-title-wrap">
+        <image class="icon icon-md" mode="aspectFit" src="/assets/icons/bolt.svg" />
+        <text class="t-headline goal-title">Today's Goal</text>
+      </view>
+      <view class="pill pill-mint shrink-0 goal-min-pill">
+        <text class="t-mono">{{todayMinutes}} / {{dailyGoalMinutes}} MIN</text>
+      </view>
+    </view>
+
+    <view wx:if="{{currentBook && currentBook.title}}" class="flex-row gap-md ph-book-row">
+      <image class="ph-cover" mode="aspectFit" src="{{currentBook.coverUrl}}" />
+      <view class="grow flex-col ph-book-info">
+        <text class="t-label text-primary">CURRENTLY READING · 正在读</text>
+        <text class="t-title clamp-2">{{currentBook.title}}</text>
+        <view class="flex-row space-between gap-sm">
+          <text class="t-small text-muted truncate ph-book-zh">{{currentBook.titleZh || currentBook.author}}</text>
+          <text class="t-mono text-mint shrink-0">{{currentBook.progress}}%</text>
+        </view>
+      </view>
+      <image class="icon icon-md shrink-0" mode="aspectFit" src="/assets/icons/chevron-right.svg" />
+    </view>
+  </view>
+</view>

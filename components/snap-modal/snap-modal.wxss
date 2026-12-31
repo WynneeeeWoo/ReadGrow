@@ -1,0 +1,97 @@
+.snap-preview {
+  background: #ffecf4;
+  border: 4rpx solid #312e30;
+  border-radius: 20rpx;
+  padding: 22rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 18rpx;
+}
+
+.snap-header-row {
+  gap: 12rpx;
+}
+
+.snap-avatar {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  border: 4rpx solid #312e30;
+  background: #ffffff;
+  flex-shrink: 0;
+}
+
+.snap-sticker-pill {
+  font-size: 20rpx;
+  padding: 6rpx 16rpx;
+}
+
+.snap-book-row {
+  background: #ffffff;
+  border: 4rpx solid #312e30;
+  border-radius: 16rpx;
+  padding: 16rpx;
+}
+
+.snap-cover {
+  width: 90rpx;
+  height: 120rpx;
+  flex: 0 0 90rpx;
+}
+
+.snap-book-text {
+  justify-content: center;
+}
+
+.snap-input-disabled {
+  opacity: 0.6;
+}
+
+.circle-options {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.circle-pill {
+  flex: 1 1 0;
+  width: 0;
+  min-width: 0;
+  min-height: 68rpx;
+  padding: 10rpx 8rpx;
+  border-radius: 18rpx;
+  font-size: 20rpx;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.circle-pill-active {
+  background: #ffd9e3;
+  border: 4rpx solid #312e30;
+  color: #312e30;
+}
+
+.circle-pill-inactive {
+  background: #f7eff2;
+  border: 4rpx solid #b2abae;
+  color: #5f5a5d;
+}
+
+.snap-notice {
+  background: #fef3c7;
+  color: #78350f;
+  border: 4rpx solid #312e30;
+  border-radius: 18rpx;
+  padding: 20rpx 22rpx;
+}
+
+.snap-share-btn {
+  width: 100%;
+}

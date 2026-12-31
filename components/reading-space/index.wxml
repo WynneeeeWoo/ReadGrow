@@ -1,0 +1,96 @@
+<view class="view-root">
+  <view class="flex-col gap-md">
+    <view class="header-group">
+      <view class="header-copy flex-col">
+        <text class="header-title-sm">My Reading Space</text>
+        <text class="t-small text-muted">我的阅读空间</text>
+      </view>
+      <view class="header-compact-btn" role="button" hover-class="btn-hover" bindtap="onLogTap">+ 打卡</view>
+    </view>
+
+    <view class="stats-row">
+      <view class="stat-card stat-pink flex-col space-between">
+        <view class="flex-row gap-xs">
+          <image class="icon icon-sm" src="/assets/icons/clock.svg" />
+          <text class="t-label">This Week 本周</text>
+        </view>
+        <text class="t-mono stat-value">{{weeklyMinutes}} MIN</text>
+      </view>
+
+      <view class="stat-card stat-mint flex-col space-between">
+        <view class="flex-row gap-xs">
+          <image class="icon icon-sm" src="/assets/icons/book-open.svg" />
+          <text class="t-label">Books Read 已读</text>
+        </view>
+        <text class="t-mono stat-value">{{booksReadCount}} BOOKS</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- Filter Tabs & Book List -->
+  <view class="flex-col gap-md">
+    <view class="seg-tabs">
+      <view class="seg-item {{filter === 'all' ? 'seg-item-active' : ''}}" hover-class="btn-hover" data-filter="all" bindtap="onFilterTap">All 全部 ({{books.length}})</view>
+      <view class="seg-item {{filter === 'reading' ? 'seg-item-active' : ''}}" hover-class="btn-hover" data-filter="reading" bindtap="onFilterTap">Reading 在读</view>
+      <view class="seg-item {{filter === 'finished' ? 'seg-item-active' : ''}}" hover-class="btn-hover" data-filter="finished" bindtap="onFilterTap">Done 已读</view>
+    </view>
+
+    <view class="flex-col gap-md">
+      <view wx:if="{{visibleBooks.length === 0}}" class="card empty-state">
+        <text class="t-small text-muted">No books in this shelf yet. Try logging a book!</text>
+      </view>
+
+      <block wx:for="{{visibleBooks}}" wx:key="id">
+        <!-- Want to Read Card -->
+        <view wx:if="{{item.isWant}}" class="card flex-row gap-md want-card">
+          <image class="book-cover" src="{{item.coverUrl}}" mode="aspectFit" />
+          <view class="grow flex-col gap-xs book-info">
+            <view class="pill {{item.badgeClass}} self-start">{{item.badgeLabel}}</view>
+            <text class="t-title">{{item.title}}</text>
+            <text wx:if="{{item.author}}" class="t-small text-muted author-line">by {{item.author}}</text>
+            <text wx:if="{{item.metaText}}" class="t-small text-muted">{{item.metaText}}</text>
+            <view wx:if="{{item.rating > 0}}" class="flex-row rating-row">
+              <block wx:for="{{item.starItems}}" wx:for-item="star" wx:key="value">
+                <image class="book-star" src="{{star.filled ? '/assets/icons/star-filled.svg' : '/assets/icons/star.svg'}}" mode="aspectFit" />
+              </block>
+              <text class="rating-score">{{item.rating}}/5</text>
+            </view>
+          </view>
+          <view class="start-btn" role="button" hover-class="btn-hover" aria-label="Start reading {{item.title}}" data-id="{{item.id}}" catchtap="onStartTap">
+            <image class="icon icon-md" src="/assets/icons/play.svg" mode="aspectFit" />
+          </view>
+        </view>
+
+        <view wx:else class="card flex-col gap-md" data-id="{{item.id}}" bindtap="onBookTap">
+          <view class="flex-row top-align gap-md">
+            <image class="book-cover" src="{{item.coverUrl}}" mode="aspectFit" />
+            <view class="grow flex-col gap-xs book-info">
+              <view class="flex-row space-between gap-xs book-meta-row">
+                <view class="pill {{item.badgeClass}}">{{item.badgeLabel}}</view>
+                <text class="t-mono {{item.isReading ? 'text-primary' : 'text-mint'}}">{{item.progress}}%</text>
+              </view>
+              <text class="t-title">{{item.title}}</text>
+              <text wx:if="{{item.author}}" class="t-small text-muted author-line">by {{item.author}}</text>
+              <text wx:if="{{item.metaText}}" class="t-small text-muted">{{item.metaText}}</text>
+              <view wx:if="{{item.rating > 0}}" class="flex-row rating-row">
+                <block wx:for="{{item.starItems}}" wx:for-item="star" wx:key="value">
+                  <image class="book-star" src="{{star.filled ? '/assets/icons/star-filled.svg' : '/assets/icons/star.svg'}}" mode="aspectFit" />
+                </block>
+                <text class="rating-score">{{item.rating}}/5</text>
+              </view>
+            </view>
+          </view>
+
+          <view wx:if="{{item.isReading}}" class="progress-track progress-track-thin">
+            <view class="progress-fill" style="width: {{item.progress}}%;"></view>
+          </view>
+
+          <view wx:if="{{item.quote}}" class="quote-box {{item.isReading ? 'quote-reading' : 'quote-finished'}} flex-row gap-sm">
+            <image class="icon icon-sm quote-icon" src="/assets/icons/quote.svg" />
+            <text class="t-small grow">{{item.quote}}</text>
+          </view>
+        </view>
+      </block>
+    </view>
+  </view>
+</view>

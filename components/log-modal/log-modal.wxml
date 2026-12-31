@@ -1,0 +1,139 @@
+<view class="modal-mask" bindtap="onClose" catchtouchmove="noop">
+  <view class="modal-card log-modal-card" catchtap="noop">
+    <view class="flex-row space-between gap-sm modal-header-row">
+      <text class="t-headline grow modal-title">Log Reading 记录阅读</text>
+      <view class="icon-btn" role="button" hover-class="btn-hover" bindtap="onClose" aria-label="Close Log Modal">
+        <image class="icon icon-md" src="/assets/icons/close.svg" mode="aspectFit" />
+      </view>
+    </view>
+
+    <scroll-view scroll-y class="log-modal-scroll">
+      <view class="modal-body">
+        <view class="flex-col gap-xs">
+          <view class="flex-row space-between gap-xs">
+            <text class="field-label">Quick Pick 从书架选择（可选）</text>
+            <text class="picker-all-hint">全部书籍可选</text>
+          </view>
+          <picker mode="selector" range="{{bookLabels}}" value="{{selectedIndex}}" bindchange="onBookChange">
+            <view class="picker-box log-picker-box">
+              <image class="icon icon-md log-book-icon" src="/assets/icons/book.svg" mode="aspectFit" />
+              <text class="grow log-picker-label truncate">{{bookLabels[selectedIndex]}}</text>
+              <text class="text-muted t-small">▾</text>
+            </view>
+          </picker>
+          <text class="t-small text-muted book-hint">也可直接输入新书名，保存后会自动加入书架</text>
+        </view>
+
+        <view class="flex-col gap-xs">
+          <text class="field-label">Book Title 书名</text>
+          <input
+            class="field-input"
+            value="{{bookTitle}}"
+            bindinput="onTitleInput"
+            placeholder="输入书名 Book Title"
+            placeholder-class="log-placeholder"
+            maxlength="80"
+          />
+        </view>
+
+        <view class="flex-col gap-xs">
+          <text class="field-label">Author 作者</text>
+          <input
+            class="field-input"
+            value="{{author}}"
+            bindinput="onAuthorInput"
+            placeholder="输入作者 Author（可选）"
+            placeholder-class="log-placeholder"
+            maxlength="60"
+          />
+        </view>
+
+        <view class="flex-col gap-xs">
+          <view class="flex-row space-between">
+            <text class="field-label">Rating 五星评分</text>
+            <text class="rating-label">{{ratingLabel}}</text>
+          </view>
+          <view class="stars-row">
+            <view
+              wx:for="{{stars}}"
+              wx:key="value"
+              class="star-btn"
+              role="button"
+              hover-class="star-btn-hover"
+              data-rating="{{item.value}}"
+              bindtap="onStarTap"
+              aria-label="Rate {{item.value}} stars"
+            >
+              <image
+                class="star-icon"
+                src="{{item.filled ? '/assets/icons/star-filled.svg' : '/assets/icons/star.svg'}}"
+                mode="aspectFit"
+              />
+            </view>
+          </view>
+          <text class="t-small text-muted book-hint">点击星星打分，再次点击同一颗星可取消评分</text>
+        </view>
+
+        <view class="flex-col gap-sm">
+          <text class="field-label">Reading Time 阅读时长</text>
+          <view class="duration-group">
+            <view class="duration-presets">
+              <view
+                wx:for="{{durationOptions}}"
+                wx:key="value"
+                class="duration-option {{timeMode === 'preset' && minutes === item.value ? 'duration-active' : 'duration-inactive'}}"
+                role="button"
+                hover-class="duration-hover"
+                data-minutes="{{item.value}}"
+                bindtap="onPresetTap"
+              >
+                <text class="duration-value">{{item.label}}</text>
+              </view>
+            </view>
+
+            <view
+              class="duration-custom {{timeMode === 'custom' ? 'duration-active' : 'duration-inactive'}}"
+              role="button"
+              hover-class="{{timeMode === 'custom' ? '' : 'duration-hover'}}"
+              bindtap="onCustomModeTap"
+            >
+              <view class="flex-col gap-xs">
+                <text class="duration-value">Custom Time</text>
+                <text class="t-small text-muted">自定义时长（1–480 分钟）</text>
+              </view>
+              <input
+                wx:if="{{timeMode === 'custom'}}"
+                class="custom-time-input"
+                type="number"
+                value="{{customMinutes}}"
+                placeholder="输入分钟数，如 45"
+                placeholder-class="log-placeholder"
+                maxlength="3"
+                focus="{{customFocused}}"
+                bindinput="onCustomMinutesInput"
+                catchtap="onCustomInputTap"
+              />
+            </view>
+          </view>
+        </view>
+
+        <view class="flex-col gap-xs">
+          <text class="field-label">One-Line Thought 一句话感想</text>
+          <input
+            class="field-input"
+            value="{{thought}}"
+            bindinput="onThoughtInput"
+            placeholder="Write what surprised you today..."
+            placeholder-class="log-placeholder"
+          />
+        </view>
+      </view>
+    </scroll-view>
+
+    <view class="modal-footer">
+      <view class="btn btn-pill btn-primary save-btn" role="button" hover-class="btn-hover" bindtap="submit">
+        <text>Save & Grow Pet 保存并喂养宠物</text>
+      </view>
+    </view>
+  </view>
+</view>

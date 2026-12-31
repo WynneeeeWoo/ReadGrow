@@ -1,0 +1,52 @@
+.dress-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.dress-item {
+  width: 48%;
+  margin: 0 0 20rpx 0;
+  padding: 22rpx;
+  border-radius: 20rpx;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+
+.dress-item-top {
+  margin-bottom: 4rpx;
+}
+
+.dress-item.dress-locked {
+  background: #f7eff2;
+  border: 4rpx solid #b2abae;
+  opacity: 0.55;
+  color: #312e30;
+}
+
+.dress-item.dress-equipped {
+  background: #ffd9e3;
+  border: 4rpx solid #312e30;
+  box-shadow: 0 6rpx 0 #312e30;
+  color: #312e30;
+}
+
+.dress-item.dress-unlocked {
+  background: #ffecf4;
+  border: 4rpx solid #312e30;
+  color: #312e30;
+}
+
+.dress-name {
+  font-size: 27rpx;
+}
+
+.dress-hint {
+  font-size: 22rpx;
+}
+
+.dress-done-btn {
+  width: 100%;
+}

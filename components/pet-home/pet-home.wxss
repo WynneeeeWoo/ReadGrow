@@ -1,0 +1,218 @@
+.ph-root {
+  width: 100%;
+  padding-top: 18rpx;
+  gap: 26rpx;
+}
+
+.ph-status {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18rpx;
+}
+
+.ph-name-wrap {
+  flex: 1 1 0;
+  min-width: 0;
+  gap: 10rpx;
+}
+
+.ph-name {
+  font-size: 38rpx;
+  max-width: 100%;
+}
+
+.ph-cat {
+  flex: 0 0 auto;
+}
+
+.ph-xp-card {
+  padding: 20rpx 24rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 14rpx;
+  border-radius: 22rpx;
+}
+
+.ph-stage {
+  width: 100%;
+  background: #ffecf4;
+  border: 4rpx solid #312e30;
+  border-radius: 24rpx;
+  box-shadow: 0 6rpx 0 #312e30;
+  padding: 22rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.habitat-pill {
+  flex: 1 1 0;
+  min-width: 0;
+  justify-content: flex-start;
+}
+
+.ph-habitat-text {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.ph-mood {
+  flex: 0 1 auto;
+  max-width: 48%;
+}
+
+.mood-text {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.ph-viewport {
+  position: relative;
+  width: 100%;
+  border: 4rpx solid #312e30;
+  border-radius: 20rpx;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.ph-pet-img {
+  width: 100%;
+  height: 390rpx;
+  display: block;
+}
+
+.ph-accessory {
+  position: absolute;
+  top: 18rpx;
+  right: 18rpx;
+  max-width: calc(100% - 36rpx);
+  box-shadow: 0 4rpx 0 #312e30;
+}
+
+.ph-bubble {
+  position: absolute;
+  left: 18rpx;
+  right: 18rpx;
+  bottom: 16rpx;
+  background: #ffffff;
+  border: 4rpx solid #312e30;
+  border-radius: 18rpx;
+  box-shadow: 0 4rpx 0 #312e30;
+  padding: 12rpx 18rpx;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.ph-bubble-icon {
+  width: 34rpx;
+  height: 34rpx;
+  flex: 0 0 34rpx;
+}
+
+.ph-bubble-text {
+  flex: 1 1 0;
+  min-width: 0;
+  font-size: 22rpx;
+  line-height: 1.4;
+}
+
+.pet-action-entry {
+  width: 100%;
+  min-height: 92rpx;
+  padding: 16rpx 20rpx;
+  border: 3rpx solid #312e30;
+  border-radius: 20rpx;
+  background: #ffffff;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.entry-hover {
+  background: #fff7fa;
+  opacity: 0.85;
+}
+
+.pet-action-left {
+  min-width: 0;
+}
+
+.pet-action-title {
+  font-size: 25rpx;
+  line-height: 1.3;
+  font-weight: 700;
+  color: #312e30;
+}
+
+.pet-action-sub {
+  font-size: 20rpx;
+  line-height: 1.4;
+  color: #5f5a5d;
+  font-weight: 500;
+}
+
+.ph-log-btn {
+  width: 100%;
+  min-height: 88rpx;
+}
+
+.ph-log-text {
+  white-space: nowrap;
+}
+
+.ph-goal {
+  width: 100%;
+  max-width: 100%;
+  align-self: stretch;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.goal-header {
+  width: 100%;
+}
+
+.goal-title-wrap {
+  align-items: center;
+  min-width: 0;
+}
+
+.goal-title {
+  font-size: 32rpx;
+  white-space: nowrap;
+}
+
+.goal-min-pill {
+  padding: 6rpx 14rpx;
+}
+
+.ph-book-row {
+  width: 100%;
+  align-items: center;
+}
+
+.ph-cover {
+  width: 108rpx;
+  height: 144rpx;
+  border: 4rpx solid #312e30;
+  border-radius: 12rpx;
+  background: #ffecef;
+  flex: 0 0 108rpx;
+}
+
+.ph-book-info {
+  gap: 6rpx;
+}
+
+.ph-book-zh {
+  flex: 1 1 0;
+  min-width: 0;
+}

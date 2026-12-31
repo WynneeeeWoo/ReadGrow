@@ -1,0 +1,66 @@
+.btb-root {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 60;
+  background: #fcf4f7;
+  padding: 14rpx 28rpx calc(16rpx + env(safe-area-inset-bottom));
+}
+
+.btb-bar {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 8rpx;
+  padding: 8rpx;
+  background: #ffffff;
+  border: 4rpx solid #312e30;
+  border-radius: 24rpx;
+  box-shadow: 0 6rpx 0 #312e30;
+}
+
+.btb-tab {
+  position: relative;
+  flex: 1 1 0;
+  width: 0;
+  min-width: 0;
+  min-height: 92rpx;
+  margin: 0;
+  padding: 10rpx 2rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4rpx;
+  border-radius: 18rpx;
+  border: 4rpx solid transparent;
+  background: transparent;
+  color: #5f5a5d;
+  box-sizing: border-box;
+}
+
+.btb-tab-active {
+  background: #ff6fa7;
+  border: 4rpx solid #312e30;
+  color: #4b0026;
+}
+
+.btb-label {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 19rpx;
+}
+
+.btb-dot {
+  position: absolute;
+  top: 8rpx;
+  right: 20rpx;
+  width: 16rpx;
+  height: 16rpx;
+  border-radius: 50%;
+  background: #ad1c62;
+  border: 3rpx solid #312e30;
+}
